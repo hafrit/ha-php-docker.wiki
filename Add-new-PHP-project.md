@@ -1,4 +1,4 @@
-1- Create you data/project_folder.  
+1- Create you `data/project_folder`.  
 2- Add `domain.conf` file under `docker/nginx/` folder.   
 3- Don't forget to add `server_name www.your-domain.xyz;` into your `domain.conf` file.   
 4- Add the `domain.conf` file path into docker-compose.yml under `webserver -> volumes`.  
